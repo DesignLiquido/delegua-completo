@@ -9,10 +9,10 @@
   dependencies:
     lodash "^4.17.21"
 
-"@designliquido/delegua-arquivos@0.2.0":
-  version "0.2.0"
-  resolved "https://registry.yarnpkg.com/@designliquido/delegua-arquivos/-/delegua-arquivos-0.2.0.tgz#1881b165735a046b07706db4513ede9dfc7aeb3a"
-  integrity sha512-WYHDbIjtbz72IznhvmJ/PrXOSoUrKpU9Wc312LoEGByzo43wxkz1Obmqdccnn6x1i2QuFpXiN+z5LludKMBwXw==
+"@designliquido/delegua-arquivos@0.2.1":
+  version "0.2.1"
+  resolved "https://registry.yarnpkg.com/@designliquido/delegua-arquivos/-/delegua-arquivos-0.2.1.tgz#d28e88b9b144d67e28a4bd3b9edeaaa056f52cf1"
+  integrity sha512-IS8oJ7yZfoXZW5GXGdDiPE1Ch1nd8M3a7LtFXcFscXprx9Dq8SF5w+zU8COJSEsY9yijvrbrNut1++OFkq2lxg==
   dependencies:
     "@designliquido/delegua" "^1.28.7"
 
@@ -80,13 +80,13 @@
   resolved "https://registry.yarnpkg.com/@designliquido/delegua-matematica/-/delegua-matematica-0.4.0.tgz#b1b9e06f6bb20040c056503a258275533485b135"
   integrity sha512-h8KdfnSKG98otwzjLvwwFatMGcUQdaKVvS4DUAeIyrmmxQYjkwt1B6TfAvSn79TTXJznYD62qrnVLLNfzX/VOg==
 
-"@designliquido/delegua-node@1.25.1":
-  version "1.25.1"
-  resolved "https://registry.yarnpkg.com/@designliquido/delegua-node/-/delegua-node-1.25.1.tgz#22ac43f6c2c22afb7b9a5ab43fecdf57fe932cfc"
-  integrity sha512-gbO/0eGLRHNv3g4uQZinWFSz+fr2ncMnC/HSYUQBelaYHMNnhsEGb6XqgTp4oJOhmyDfPWO2Ok6PC2316xHI5Q==
+"@designliquido/delegua-node@1.25.3":
+  version "1.25.3"
+  resolved "https://registry.yarnpkg.com/@designliquido/delegua-node/-/delegua-node-1.25.3.tgz#9ea8bcc8745cda5793dd99c42f56dd21cd87d9e6"
+  integrity sha512-e+1Am0S2Md3MPVJ7q2SBAIRbruh0OmbHQZy+wJWXlXDa3bKvNZYvZXaC68ZrOyaHr4VUAJuSFso9DIdUuD1JJA==
   dependencies:
     "@designliquido/birl" "^0.6.21"
-    "@designliquido/delegua" "^1.28.7"
+    "@designliquido/delegua" "^1.28.10"
     "@designliquido/delegua-interface-grafica" "^0.1.0"
     "@designliquido/mapler" "^0.7.21"
     "@designliquido/portugol-studio" "^0.11.21"
